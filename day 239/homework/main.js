@@ -58,12 +58,38 @@ class Product{
     }
     static
     applyDiscount(products, extraPercent){
-        
+        let res = []
+        for(let i of products){
+            res.push({
+                prName: i.prName,
+                price: i.price -= (i.price * (extraPercent / 100))
+            })
+        }
+        return res
+    }
+    static
+    mostExpensive(products){
+        let res = products.sort((a,b) => b.price - a.price)
+        return res[0]
     }
 }
 let arr = [
     {
         prName: 'bread',
-        
+        price: 10
+    },
+    {
+        prName: 'banana',
+        price: 20
+    },
+    {
+        prName: 'orange',
+        price: 15
+    },
+    {
+        prName: 'bluebery',
+        price: 5
     }
 ]
+console.log(Product.applyDiscount(arr, 10))
+console.log(Product.mostExpensive(arr))
