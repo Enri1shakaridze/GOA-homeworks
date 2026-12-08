@@ -2,13 +2,7 @@ import { useState } from 'react'
 import './App.css'
 
 function App() {
-  const [name, setname] = useState("")
-  const [lastName, setLastName] = useState("");
-  const [age, setAge] = useState("");
-  const [address, setAddress] = useState("");
-  const [classNumber, setClassNumber] = useState("");
   const [studentId, setStudentId] = useState("");
-  const [lunch, setlunch] = useState("");
 
   return (
     <>
