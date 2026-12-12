@@ -1,9 +1,26 @@
 # შეასრულეთ პითონით:
 
 # 1) https://www.codewars.com/kata/56a75b91688b49ad94000015/train/python
-
+def abundant_number(num):
+    res = 0
+    for i in range(1, num):
+        if num % i == 0:
+            res+=i
+    print(num)
+    print(res)
+    return True if num < res else False
 # 2) https://www.codewars.com/kata/581a825154f4dba286000014/train/python
-
+def battle_outcome(attacker, defender):
+    attacker = sorted(attacker)[::-1]
+    defender = sorted(defender)[::-1]
+    res1 = 0
+    res2 = 0
+    for i in range(min(len(attacker), len(defender))):
+        if attacker[i] > defender[i]:
+            res1+=1
+        else:
+            res2+=1
+    return (res2, res1)
 # 3) https://www.codewars.com/kata/5a81b78d4a6b344638000183/train/python
 def conjugate(verb):
     res = []
