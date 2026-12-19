@@ -19,7 +19,7 @@ function App() {
             <h1 className='tracking-[25px] text-5xl'>COMING <br /> SOON</h1>
             <p className='text-[hsl(0,36%,70%)] '>Lorem, ipsum dolor sit amet consectetur adipisicing elit. <br /> Eius et officiis odio nemo, excepturi  repudiandae<br /> quae exercitationem.</p>
             <div className='flex '>
-              <input className='border-1 h-12 pl-3 w-70 text-[hsl(0,36%,70%)] border-[hsl(0, 100%, 98%)] rounded-2xl' type="text" placeholder='Enter Address' />
+              <input className='border h-12 pl-3 w-70 text-[hsl(0,36%,70%)] border-[hsl(0, 100%, 98%)] rounded-2xl' type="text" placeholder='Enter Address' />
               <div onClick={(e) => {
                   e.target.previousElementSibling.value.includes('@gmail.com') ? e.target.parentElement.nextElementSibling.textContent='': e.target.parentElement.nextElementSibling.textContent='Please provide a valid email'
                 }} className='-translate-x-10 flex justify-center items-center h-12 w-30 rounded-full p-5 bg-[hsl(0,36%,70%)]'>
