@@ -1,0 +1,27 @@
+@import "tailwindcss";
+.stbi{
+    background-image: url("./images/bg-intro-desktop.svg");
+    background-repeat: no-repeat;
+    margin-top: -120px;
+    margin-right: -140px;
+}
+.stbi img{
+    transform: translateX(120px);
+}
+
+.fdiv{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    background-color: white;
+    box-shadow: 1px 1px 11px black;
+    width: 300px;
+    height: 300px;
+    transform: translate(-50%, -80%);
+}
+
+@media (min-width: 480px){
+    .fdiv{
+        transform: translate(100000px, 100000000px);
+    }
+}
