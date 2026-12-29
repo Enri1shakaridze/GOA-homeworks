@@ -65,12 +65,13 @@ function App() {
               <div>
                 <h1 className='scale-[0.9] text-[22px] text-white font-bold'>$49</h1>
               </div>
-            </div>            <input type="text" className='bg-white ml-2 mt-3 h-10 w-60 pl-5 text-xs rounded-full' placeholder='Type a message' />
+            </div>            
+            <input type="text" className='bg-white ml-2 mt-3 h-10 w-60 pl-5 text-xs rounded-full' placeholder='Type a message' />
           </div>
         </div>
         <div>
-          <h1 className='text-6xl font-semibold mb-10 text-fuchsia-950'>Simple Booking</h1>
-          <p className='text-1xl text-gray-400'>Lorem ipsum dolor sit amet, consectetur adipisicing elit. <br /> Sint, temporibus nisi aut, officiis est debitis facere harum <br /> laudantium voluptas inventore libero, officia quia vel maxime <br /> magnam quidem reprehenderit quis voluptate.</p>
+          <h1 className='text-6xl font-semibold mb-10 text-fuchsia-950 max-[480px]:text-center p-2'>Simple Booking</h1>
+          <p className='text-1xl text-gray-400 max-[480px]:text-center p-2'>Lorem ipsum dolor sit amet, consectetur adipisicing elit. <br /> Sint, temporibus nisi aut, officiis est debitis facere harum <br /> laudantium voluptas inventore libero, officia quia vel maxime <br /> magnam quidem reprehenderit quis voluptate.</p>
         </div>
       </div>
     </>
